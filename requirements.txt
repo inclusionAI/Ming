@@ -22,7 +22,7 @@ soundfile==0.12.1
 librosa
 rich
 mmgw-python
-transformers==4.57.1
+transformers==5.25.0
 accelerate==0.33.0
 # flash_attn==2.7.0  # to accelerate installation process, please install  ${YOUR_MODEL_PATH}/flash_attn-2.7.0.post1%2Bcu12torch2.4cxx11abiFALSE-cp310-cp310-linux_x86_64.whl
 wget

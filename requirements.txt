@@ -30,6 +30,6 @@ IPython
 vllm==0.8.5
 x_transformers==2.15.2
 pynini==2.1.7
-pyarrow==23.0.0
+pyarrow==26.0.1
 loguru==0.7.3
 mmengine==0.10.7
